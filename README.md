@@ -6,7 +6,7 @@ A public log documenting my Python fundamentals and small projects.
 - [x] Install Python + VS Code
 - [x] Print, comments, variables, and data types (`int`, `float`, `str`, `bool`) #basics.py
 - [x] Input / output and operators (`+`, `-`, `*`, `/`, `//`, `%`, `**`) #input.py, #operators.py
-- [ ] Control flow (`if` / `elif` / `else`, `for`, `while`, `break`, `continue`) 
+- [x] Control flow (`if` / `elif` / `else`, `for`, `while`, `break`, `continue`), if_elif_else.py
 - [ ] Functions (`def`, `return`, arguments)
 - [ ] Collections (`list`, `tuple`, `set`, `dict`)
 - [ ] String methods (`.upper()`, `.split()`, `.strip()`)
